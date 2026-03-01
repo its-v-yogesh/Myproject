@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ subject.upper() }} Question Paper</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>{{ subject.upper() }} Question Paper</h1>
+        <h3>Difficulty: {{ difficulty.capitalize() }}</h3>
+
+        <!-- MCQ Section -->
+        <h2>MCQs:</h2>
+        <div class="mcq-section">
+            <ol type="1">
+                {% for q, options, ans in paper['mcq'] %}
+                <li>
+                    {{ q }}
+                    <ul>
+                        {% for opt in options %}
+                        <li>{{ opt }}</li>
+                        {% endfor %}
+                    </ul>
+                </li>
+                {% endfor %}
+            </ol>
+        </div>
+
+        <!-- Short Questions -->
+        <h2>Short Questions:</h2>
+        <div class="short-section">
+            <ol type="1">
+                {% for q in paper['short'] %}
+                <li>{{ q }}</li>
+                {% endfor %}
+            </ol>
+        </div>
+
+        <!-- Long Questions -->
+        <h2>Long Questions:</h2>
+        <div class="long-section">
+            <ol type="1">
+                {% for q in paper['long'] %}
+                <li>{{ q }}</li>
+                {% endfor %}
+            </ol>
+        </div>
+
+        <a href="{{ url_for('index') }}">Generate Another Paper</a>
+    </div>
+</body>
+</html>

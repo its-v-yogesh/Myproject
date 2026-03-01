@@ -1,0 +1,47 @@
+Subject: python
+Difficulty: easy
+
+===== MCQ =====
+Q1) Keyword to define function?
+   A. func
+   B. def
+   C. function
+   D. define
+   Answer: B
+
+Q2) List indexing starts at?
+   A. 0
+   B. 1
+   C. -1
+   D. Any
+   Answer: A
+
+Q3) Which is immutable?
+   A. List
+   B. Tuple
+   C. Dictionary
+   D. Set
+   Answer: B
+
+Q4) Python supports?
+   A. OOP
+   B. Procedural
+   C. Both
+   D. None
+   Answer: C
+
+Q5) Which defines block in Python?
+   A. Braces
+   B. Indentation
+   C. Parenthesis
+   D. Quotes
+   Answer: B
+
+===== Short Questions =====
+Q1) What is Python?
+Q2) What is operator?
+Q3) What is tuple?
+
+===== Long Questions =====
+Q1) Explain strings in Python.
+Q2) Explain lists with examples.

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Question Paper Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Question Paper Generator</h1>
+        <form method="POST">
+            <label for="subject">Select Subject:</label>
+            <select name="subject" id="subject" required>
+                {% for sub in subjects %}
+                    <option value="{{ sub }}">{{ sub.upper() }}</option>
+                {% endfor %}
+            </select>
+
+            <label for="difficulty">Select Difficulty:</label>
+            <select name="difficulty" id="difficulty" required>
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
+            </select>
+
+            <label for="num_mcq">Number of MCQs:</label>
+            <input type="number" name="num_mcq" min="1" value="5" required>
+
+            <label for="num_short">Number of Short Questions:</label>
+            <input type="number" name="num_short" min="1" value="3" required>
+
+            <label for="num_long">Number of Long Questions:</label>
+            <input type="number" name="num_long" min="1" value="2" required>
+
+            <button type="submit">Generate Question Paper</button>
+        </form>
+    </div>
+</body>
+</html>
